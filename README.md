@@ -80,11 +80,17 @@ Passionate about clean code, scalable architecture, and shipping things that act
 
 <div align="center">
 
-![Miguel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=miguelorg12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=miguelorg12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="Miguel's GitHub Stats" onerror="this.style.display='none'" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miguelorg12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelorg12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" onerror="this.style.display='none'" />
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=miguelorg12&theme=tokyonight&hide_border=true)
+<br/>
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=miguelorg12&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+<br/>
+
+[![Miguel's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=miguelorg12&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
