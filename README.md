@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f2318,1a3a2a,2d5c42&height=220&section=header&text=Miguel%20Villalpando&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Fullstack%20Developer%20%E2%80%A2%20Software%20Engineer&descAlignY=60&descSize=19&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0f2318,1a3a2a,2d5c42&height=220&section=header&text=Miguel%20Villalpando&fontSize=54&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20Fullstack%20Developer&descAlignY=60&descSize=19&animation=fadeIn" width="100%" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1000&color=4a9e6e&center=true&vCenter=true&width=620&lines=Hey+there%2C+I%27m+Miguel+%F0%9F%91%8B;Fullstack+Developer+from+M%C3%A9xico+%F0%9F%87%B2%F0%9F%87%BD;Ex+John+Deere+%E2%80%94+Open+to+work+%F0%9F%9A%80;I+build+things+that+actually+work+%F0%9F%94%A7;React+%C2%B7+Node.js+%C2%B7+AWS+%C2%B7+TypeScript)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1000&color=4a9e6e&center=true&vCenter=true&width=620&lines=Hey+there%2C+I%27m+Miguel+%F0%9F%91%8B;Software+Engineer+%40+TECSOM+%F0%9F%8F%AD;Ex+John+Deere+%C2%B7+Fullstack+Developer;Building+software+for+the+factory+floor+%F0%9F%94%A7;React+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+AWS)](https://git.io/typing-svg)
 
 <br/>
 
@@ -22,22 +22,38 @@
 ```typescript
 const miguel = {
   location:    "Torreón, Coahuila 🇲🇽",
-  role:        "Fullstack Developer",
-  experience:  "2+ years in real enterprise environments",
-  status:      "🟢 Open to work — available immediately",
-  recentWork:  "John Deere — manufacturing systems (2025)",
+  role:        "Software Engineer · Fullstack Developer",
+  current:     "TECSOM — manufacturing systems for a metalworking plant",
+  previously:  ["John Deere", "SoliduSystems"],
+  experience:  "2.5+ years in enterprise & manufacturing environments",
   stack:       ["React", "Node.js", "TypeScript", "AWS", "Laravel"],
+  methods:     ["Scrum", "Kanban", "CI/CD"],
   languages:   ["Spanish (native)", "English B2"],
   passions:    ["Clean code", "Scalable architecture", "IoT", "DevOps"],
   funFact:     "Led a robotics team that won Rookie All Star 🤖",
 };
 ```
 
-- 🏭 Ex **John Deere** — built production-critical systems for manufacturing operations
-- 🎓 B.Eng. in **Software Engineering** @ Universidad Tecnológica de Torreón *(graduating Mar 2026)*
-- 🧑‍💼 Led technical teams on enterprise, hospital-grade and security projects
-- 🌱 Currently deepening: **cloud infrastructure**, **DevOps**, and **IaC with Terraform**
-- 🤝 Open to full-time roles, freelance, or interesting collaborations
+- 🏭 **Software Engineer @ TECSOM** — maintaining production systems for a metalworking manufacturer, plus on-site training for plant operators in English & Spanish
+- 🚜 Ex **John Deere** — shipped fullstack features for manufacturing apps used daily on the production line
+- 🎓 **B.Eng. in Multiplatform Software Development & Management** @ Universidad Tecnológica de Torreón *(2026)*
+- 🧑‍💼 Led technical teams on security, hospital-grade (IoT) and business projects
+- 🌱 Currently deepening: **cloud infrastructure**, **DevOps** and **IaC with Terraform**
+- 🤝 Open to freelance work and interesting collaborations
+
+---
+
+## 💼 Experience
+
+<div align="center">
+
+| 　 | Role | Company | Period | Highlights |
+|---|------|---------|--------|------------|
+| 🏭 | **Software Engineer** | TECSOM | Aug 2026 — Present | Manufacturing system for a metalworking operation · bilingual operator training |
+| 🚜 | **IT Intern · Fullstack Dev** | John Deere | May 2025 — Jul 2026 | Production-line apps · Scrum · live production environment |
+| 🧾 | **Fullstack Developer** | SoliduSystems | Apr 2024 — Apr 2025 | E-billing & payments for oil & gas · UI/UX · native Android |
+
+</div>
 
 ---
 
@@ -50,8 +66,8 @@ const miguel = {
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 
 **Backend**
@@ -61,14 +77,18 @@ const miguel = {
 ![AdonisJS](https://img.shields.io/badge/AdonisJS-220052?style=for-the-badge&logo=adonisjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-**Languages**
+**Mobile**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
@@ -96,10 +116,10 @@ const miguel = {
 
 | 　 | Project | Role | Stack | What it does |
 |---|---------|------|-------|--------------|
-| 🔒 | **Security Rounds System** | Tech Lead | React · Node.js · PostgreSQL | Web & desktop app for security patrol checkpoint management |
-| 🏥 | **Hospital Management + IoT** | Frontend Lead | React · WebSockets · IoT | Real-time incubator monitoring system for medical staff |
-| 🛒 | **Fullstack POS System** | Fullstack Dev | Laravel · MySQL · Bootstrap | Sales, inventory & reporting replacing manual business ops |
-| 💡 | **Startup MVP — Hackathon MTY** | Fullstack Dev | React · Node.js | Financial projections & metrics dashboard, built under pressure |
+| 🔒 | **Security Rounds System** | Tech Lead | React · Node.js · PostgreSQL | Web & desktop app for patrol checkpoint management — led sprints, code reviews and architecture |
+| 🏥 | **Hospital Management + IoT** | Frontend Lead | React · WebSockets · IoT | Real-time incubator monitoring with IoT sensors for medical staff |
+| 🛒 | **Fullstack POS System** | Fullstack Dev | Laravel · MySQL · Bootstrap | Sales, inventory, users & reporting — replaced manual business processes |
+| 💡 | **Hackathon MTY MVP** | Fullstack Dev | React · Node.js | Financial projections & metrics dashboard for startups, built against the clock |
 
 </div>
 
@@ -131,8 +151,10 @@ const miguel = {
 
 | 　 | Achievement | Year |
 |---|-------------|------|
-| 🏭 | **John Deere** — Professional internship, built production-critical manufacturing systems | 2025 |
-| 🚀 | **Hackathon MTY** — Financial MVP for startups, delivered under time pressure | 2025 |
+| 🏭 | **TECSOM** — Software Engineer for metalworking manufacturing systems | 2026 |
+| 🎓 | **B.Eng.** in Multiplatform Software Development & Management — UTT | 2026 |
+| 🚜 | **John Deere** — Fullstack features shipped to a live production line | 2025–2026 |
+| 🚀 | **Hackathon MTY** — Startup financial MVP delivered under time pressure | 2025 |
 | 🤖 | **FIRST Robotics** — Programming team leader, *"Rookie All Star"* Award | 2019–2021 |
 
 </div>
